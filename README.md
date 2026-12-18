@@ -8,14 +8,14 @@ Apprendre a collaborer avec Git et GitHub.
 
 
 
-Membres
+### **Membres**
 
 * Esther Cadet
 * Raynaldi Duverne
 
 
 
-Activités
+#### **Activités**
 
 * Initiation a Git
 * Découverte de GitHub
@@ -25,10 +25,14 @@ Activités
 
 
 
-Nouvelle fonctionnalité
+### **Nouvelle fonctionnalité**
 
 
 
 * Creation d'une branche Git.
 * Travail indépendant sur les modifications.
+
+
+
+Responsable du projet : Esther
 
