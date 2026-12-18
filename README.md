@@ -33,6 +33,12 @@ Apprendre a collaborer avec Git et GitHub.
 * Travail indépendant sur les modifications.
 
 
-
 Responsable du projet : Esther
+
+
+Équipe: cybersécurité
+
+
+
+
 
