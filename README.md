@@ -32,3 +32,11 @@ Nouvelle fonctionnalité
 * Creation d'une branche Git.
 * Travail indépendant sur les modifications.
 
+
+
+Responsable du projet: Esther
+
+
+
+Responsable du projet: Équipe cybersécurité
+
