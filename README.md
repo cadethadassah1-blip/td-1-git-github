@@ -1,6 +1,6 @@
-# Club cybersecurite.
+# Club cybersécurité.
 
-Bienvenue dans le depot du club cybersecurite.
+Bienvenue dans le depot du club cybersécurité.
 
 ## Objectif
 
@@ -15,11 +15,20 @@ Membres
 
 
 
-Activites
+Activités
 
 * Initiation a Git
-* Decouverte de GitHub
-* Pratique de la cybersecurite
+* Découverte de GitHub
+* Pratique de la cybersécurité
 
 
+
+
+
+Nouvelle fonctionnalité
+
+
+
+* Creation d'une branche Git.
+* Travail indépendant sur les modifications.
 
